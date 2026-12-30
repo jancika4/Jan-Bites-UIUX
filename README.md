@@ -35,3 +35,22 @@ UI/UX Design Completed.
 ## Figma Design
 
 [View Jan Bites – Food Ordering App on Figma](https://www.figma.com/design/wOhwZPQwYFM6iCpioNdpAi/Food-Ordering-App?node-id=7-3&t=JS25Gu66dM4s3KJl-1)
+
+## 📱 App Screenshots
+
+### Login Screen
+![Login Screen](Login%20page.png)
+
+
+
+### App UI Screens
+![App Screen](iPhone%2014%20%26%2015%20Pro%20Max%20-%201%20(1).png)
+
+![App Screen](iPhone%2014%20%26%2015%20Pro%20Max%20-%201.png)
+
+
+![Food Details](food%20details.png)
+
+![App Screen](iPhone%2014%20%26%2015%20Pro%20Max%20-%203.png)
+
+![App Screen](iPhone%2014%20%26%2015%20Pro%20Max%20-%204.png)
