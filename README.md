@@ -31,3 +31,7 @@ Jancika S
 
 ## Project Status
 UI/UX Design Completed.
+
+## Figma Design
+
+[View Jan Bites – Food Ordering App on Figma](https://www.figma.com/design/wOhwZPQwYFM6iCpioNdpAi/Food-Ordering-App?node-id=7-3&t=JS25Gu66dM4s3KJl-1)
