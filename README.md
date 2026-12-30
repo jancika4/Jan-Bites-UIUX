@@ -1,0 +1,33 @@
+# Jan Bites – Food Ordering App UI/UX Design
+
+## Project Overview
+Jan Bites is a food ordering mobile application designed to provide users with a simple, smooth, and user-friendly food ordering experience.
+
+## Project Type
+UI/UX Design – Mobile Application
+
+## Tools Used
+- Figma
+- UI/UX Design
+- Wireframing
+- Prototyping
+
+## Key Screens
+- Splash Screen
+- Login Screen
+- Home Screen
+- Food Details Screen
+- Order Details Screen
+- Payment Screen
+
+## Design Goals
+- Simple and clean interface
+- Easy navigation
+- User-friendly ordering process
+- Smooth payment experience
+
+## Designer
+Jancika S
+
+## Project Status
+UI/UX Design Completed.
